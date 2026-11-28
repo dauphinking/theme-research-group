@@ -90,3 +90,7 @@ The DCS platform supports closed-loop validation of multiloop process control, A
 The team has established long-term cooperation with leading industry partners including Nanfang Pump Industry and Beijing Enterprises Water Group (BEWG), covering algorithm validation, engineering implementation, platform integration, pump-system energy optimization, critical-equipment health management, and scaled deployment.
 
 The modular architecture supports deployment from a single process unit and progressive expansion to plant-wide AI control. It is suitable for both intelligent construction of new plants and phased upgrades of existing facilities while preserving their current control systems.
+
+## Related Engineering Project Experience
+
+The team contributed to a membrane-system control project for a GE China wastewater treatment plant.
