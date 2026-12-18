@@ -4,8 +4,8 @@ title: Bihui JIN
 role: Chief Engineer
 avatar_filename: avatar.jpg
 interests:
-  - Precision control for thermal processes
-  - Robotics and industrial AI
+  - Precision control
+  - Energy and environmental engineering
 social:
   - display:
       header: false
@@ -35,4 +35,4 @@ superuser: false
 user_groups:
   - Postdocs and Engineers
 ---
-Bihui Jin holds engineering and master's degrees in robotics and operations research, and in energy. He has extensive industry experience in high-tech fields, with a focus on translating advanced technologies into industrial applications. His interests include precision control and robotics. He holds seven granted invention patents. He also contributes to [EyeComing](https://www.eyecoming.com/), a remote assistance app that helps connect people across China with community support.
+Bihui Jin holds engineering and master's degrees in robotics and operations research, and in energy. He has extensive industry experience in high-tech fields, with a focus on translating advanced technologies into industrial applications. His interests include precision control and energy and environmental engineering. He holds seven granted invention patents. He also contributes to [EyeComing (小艾帮帮)](https://www.eyecoming.com/english/), a remote visual assistance platform that connects blind and visually impaired people in China with volunteers for everyday support.
