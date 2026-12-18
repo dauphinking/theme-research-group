@@ -19,6 +19,8 @@ social:
     icon: envelope
 education:
   courses:
+    - course: Executive Education in Environmental Management
+      institution: Zhejiang University (ZJU) & Beijing Enterprises Water Group (BEWG)
     - course: Engineering degree in Robotics and Operations Research
       institution: ENSTA, Institut Polytechnique de Paris
       year: 2011
